@@ -1,1 +1,4 @@
-export interface TipoDocumento {}
+export interface TipoDocumento {
+    idSexo: string;
+    descripcion: string;
+}
